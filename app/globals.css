@@ -88,7 +88,6 @@ p {
   margin-inline: auto;
 }
 
-/* Header */
 
 .site-header {
   position: sticky;
@@ -200,7 +199,6 @@ p {
   box-shadow: 0 0 0 3px rgba(215, 167, 107, 0.16);
 }
 
-/* Page scaffolding */
 
 .page {
   padding: 34px 0 64px;
@@ -251,7 +249,6 @@ p {
   color: var(--muted);
 }
 
-/* Buttons and badges */
 
 .btn {
   display: inline-flex;
@@ -360,7 +357,6 @@ p {
   font-weight: 500;
 }
 
-/* Chat */
 
 .demo-banner {
   display: flex;
@@ -765,7 +761,6 @@ p {
   color: var(--muted);
 }
 
-/* Side rail */
 
 .rail {
   display: flex;
@@ -835,7 +830,6 @@ p {
   border-bottom: 1px solid #b9ccbf;
 }
 
-/* Source drawer */
 
 .drawer-overlay {
   position: fixed;
@@ -980,7 +974,6 @@ p {
   margin-top: 10px;
 }
 
-/* Documents / admin */
 
 .stat-grid {
   display: grid;
@@ -1170,7 +1163,6 @@ tbody tr:hover {
   flex-wrap: wrap;
 }
 
-/* Evaluation */
 
 .eval-summary {
   display: flex;
@@ -1317,7 +1309,6 @@ tbody tr:hover {
   line-height: 1.55;
 }
 
-/* How page */
 
 .how-grid {
   display: grid;
@@ -1439,7 +1430,6 @@ tbody tr:hover {
   line-height: 1.55;
 }
 
-/* Footer */
 
 .site-footer {
   border-top: 1px solid var(--line);
@@ -1464,7 +1454,6 @@ tbody tr:hover {
   color: var(--green);
 }
 
-/* Responsive */
 
 @media (max-width: 960px) {
   .chat-layout,

@@ -110,7 +110,6 @@ export const documents: DocumentRecord[] = [
 ];
 
 export const chunks: Chunk[] = [
-  // Mokotów listing, 5 chunks
   {
     id: "mk-1",
     docId: "listing-mokotow-14",
@@ -142,7 +141,6 @@ export const chunks: Chunk[] = [
     text: "Legal and financial notes: the flat has a land registry entry with no mortgage. The seller bought it in 2014 and pays personal income tax on a sale before five years. The price includes the storage room but not the furniture. The agency commission is 2.5 percent plus VAT. The seller asks for a deposit of 5 percent on signing the preliminary contract.",
   },
 
-  // Wola listing, 5 chunks
   {
     id: "wo-1",
     docId: "listing-wola-22",
@@ -174,7 +172,6 @@ export const chunks: Chunk[] = [
     text: "Legal and energy notes: the flat has a separate land registry entry and no mortgage. The energy performance certificate is class B, issued in 2019. The current rent is 4 200 PLN per month plus building charges. The tenant has paid a deposit of 8 400 PLN. The seller will transfer the deposit to the buyer at completion and the lease continues on the same terms.",
   },
 
-  // Draft agreement A, 7 chunks
   {
     id: "ca-1",
     docId: "contract-draft-a-2025-03",
@@ -218,7 +215,6 @@ export const chunks: Chunk[] = [
     text: "Signatures. The owner signed this draft on 11 March 2025 in Warsaw. The agency signed on the same day. The draft refers to a lease that was not attached at signing. The parties agreed that a final version would follow after the tenant was chosen. This draft was replaced by signed agreement B on 4 November 2025. The agency archive keeps the draft for audit.",
   },
 
-  // Signed agreement B, 6 chunks
   {
     id: "cb-1",
     docId: "contract-signed-b-2025-11",
@@ -256,7 +252,6 @@ export const chunks: Chunk[] = [
     text: "Disputes and governing law. The agreement is governed by Polish law. The parties first try to settle a dispute in writing within 21 days. If they do not settle it, the court in Warsaw has jurisdiction. A change to the agreement needs the signature of both parties. If one clause is invalid, the other clauses stay in force. The agreement is in Polish and English.",
   },
 
-  // Lease template, 6 chunks
   {
     id: "lt-1",
     docId: "lease-template-2024",
@@ -294,7 +289,6 @@ export const chunks: Chunk[] = [
     text: "Maintenance, inspections and end of lease. The tenant keeps the flat clean and reports faults within 48 hours. The owner repairs the structure and the fixed installations. The agency inspects the flat once a year with seven days' notice. At the end of the lease the tenant returns all keys and pays the final bills. The flat must be in the same condition, with normal wear accepted.",
   },
 
-  // Market report, 10 chunks
   {
     id: "mr-1",
     docId: "market-report-q3-2026",
@@ -356,7 +350,6 @@ export const chunks: Chunk[] = [
     text: "Methodology and sources. The report uses closed transaction data from the agency network, land registry records and listing portals. The sample is 4 300 transactions between July and September 2026. Asking prices are weighted by floor area. The report removes duplicate listings and flats above 200 square metres. Figures are rounded. The next report will be published in January 2027.",
   },
 
-  // Fee policy, 4 chunks
   {
     id: "fp-1",
     docId: "agency-fee-policy",
@@ -382,7 +375,6 @@ export const chunks: Chunk[] = [
     text: "Exclusivity and refunds. An exclusive listing runs for 90 days and may be extended in writing. If the owner sells through another agency during the exclusive period, the full commission is still due. The commission is refunded only if the agency made a material error in the listing agreement. A complaint must be sent in writing within 14 days of the invoice. The policy follows the agency code of conduct.",
   },
 
-  // Handover checklist, 2 chunks
   {
     id: "hc-1",
     docId: "handover-checklist",
